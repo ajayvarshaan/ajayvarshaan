@@ -44,11 +44,15 @@ I enjoy transforming ideas into real-world applications, experimenting with emer
 
 
 
+
 ## 📈 Contribution Analytics
 
-[![Ajay's Activity Graph](https://gitshine.com/graph?username=ajayvarshaan&bg_color=0d1117&color=c9d1d9&line=00e5ff&point=bc8cff&area=true&area_color=312e81&hide_border=true&custom_title=GitHub%20Contribution%20Activity&height=350&days=90)](https://github.com/ajayvarshaan)
+[![Ajay's Activity Graph](https://gitshine.com/graph?username=ajayvarshaan&bg_color=0d1117&color=c9d1d9&line=00e5ff&point=ffffff&area=true&area_color=164e63&hide_border=true&height=350&radius=12&custom_title=GitHub%20Contribution%20Trends)](https://github.com/ajayvarshaan)
 
-> Building today, innovating with AI for tomorrow. 🚀
+**Building today, innovating with AI for tomorrow.** 🚀
+
+
+
 
 
 
