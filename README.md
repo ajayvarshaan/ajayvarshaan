@@ -43,9 +43,9 @@ I enjoy transforming ideas into real-world applications, experimenting with emer
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ajayvarshaan&show_icons=true&theme=tokyonight)
+## 📈 Contribution Activity
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ajayvarshaan&layout=compact&theme=tokyonight)
+[![Ajay's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ajayvarshaan&theme=tokyo-night&area=true&hide_border=true)](https://github.com/ajayvarshaan)
 
 
 **"Building today, innovating with AI for tomorrow."** 🚀
