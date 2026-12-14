@@ -1,25 +1,13 @@
+# 👋 Hey, I'm Ajay Varshaan!
 
 <div align="center">
 
-# 👋 Hey, I'm Ajay Varshaan!
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=25&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=750&height=60&lines=AI+Full+Stack+Developer;Generative+AI+Enthusiast;Building+Intelligent+Applications;Exploring+LLMs%2C+RAG+%26+AI+Agents" alt="Animated introduction"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=750&height=60&lines=AI+Full+Stack+Developer;Generative+AI+Enthusiast;Building+Intelligent+Applications;Exploring+LLMs+%7C+RAG+%7C+AI+Agents" />
+**AI Full Stack Developer | Generative AI | MERN Stack | Data Analytics**
 
-### AI Full Stack Developer | Generative AI | MERN Stack | Data Analytics
-
-<a href="YOUR_LIVE_PORTFOLIO_URL">
-<img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
-</a>
-
-<a href="https://github.com/ajayvarshaan/Portfolio-AJAY">
-<img src="https://img.shields.io/badge/PORTFOLIO_SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/ajayvarshaan">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<img src="https://komarev.com/ghpvc/?username=ajayvarshaan&label=PROFILE+VIEWS&color=00e5ff&style=flat"/>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ajayvarshaan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ajayvarshaan)
 
 </div>
 
@@ -27,18 +15,18 @@
 
 ## 🚀 About Me
 
-I'm **Ajay Varshaan**, an AI Full Stack Developer and M.Tech Computer Science and Engineering student passionate about building intelligent applications, exploring emerging AI technologies, and developing scalable software solutions.
+I'm **Ajay Varshaan**, an aspiring AI Full Stack Developer and M.Tech Computer Science and Engineering student passionate about building intelligent applications, exploring emerging AI technologies, and developing scalable software solutions.
 
-Currently working as a **Full Stack Developer Intern at Saasta Software & Services**, expanding my knowledge of AI technologies, software architecture, and real-world application development.
+Currently working as a **Full Stack Developer Intern at Saasta Software & Services**, where I'm expanding my technical knowledge and gaining industry exposure through real-world development and AI-focused work.
 
-Previously, I completed a **6-month Web Developer Internship at Maarrs Solutions**, gaining practical experience in frontend development, responsive UI design, REST API integration, and production-level web applications.
+Previously, I completed a **6-month Web Developer Internship at Maarrs Solutions**, where I gained practical experience in frontend development, responsive UI design, API integration, and building production-level web applications.
 
-I enjoy combining software engineering with Artificial Intelligence to create meaningful, scalable, and user-centric applications.
+I enjoy combining software engineering with artificial intelligence to create meaningful, user-centric applications.
 
 ### 💼 Professional Journey
 
 - 💻 **Current:** Full Stack Developer Intern — Saasta Software & Services.
-- 🌐 **Previous:** Web Developer Intern — Maarrs Solutions (6 Months).
+- 🌐 **Previously:** Web Developer Intern — Maarrs Solutions (6 Months).
 - 🎓 **Education:** M.Tech Computer Science and Engineering.
 - 🤖 **Focus:** AI Full Stack Development, Generative AI and Intelligent Systems.
 
@@ -58,30 +46,16 @@ I enjoy combining software engineering with Artificial Intelligence to create me
 - Vector Databases, Embeddings and Semantic Search.
 - AI Application Architecture.
 
-### 🤝 Collaboration Interests
+### 🤝 Let's Collaborate
 
 - AI/ML and Generative AI projects.
 - Full Stack Web Development.
 - Open-source developer tools.
-- Intelligent automation and AI-powered applications.
+- Innovative AI-powered applications.
 
----
+### 💬 Ask Me About
 
-## 🌐 My Portfolio
-
-<div align="center">
-
-### Explore My Development Journey
-
-<a href="YOUR_LIVE_PORTFOLIO_URL">
-<img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
-</a>
-
-**Projects | Technical Skills | Experience | Contact**
-
-[View Portfolio Source Code](https://github.com/ajayvarshaan/Portfolio-AJAY)
-
-</div>
+React.js • TypeScript • JavaScript • Python • FastAPI • Node.js • MongoDB • PostgreSQL • RAG • LLMs • Generative AI • Power BI
 
 ---
 
@@ -99,13 +73,12 @@ I enjoy combining software engineering with Artificial Intelligence to create me
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
-![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 
 ### Backend & Databases
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
@@ -115,9 +88,9 @@ I enjoy combining software engineering with Artificial Intelligence to create me
 
 ![Generative AI](https://img.shields.io/badge/Generative_AI-8E44AD?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-6C5CE7?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-00A67E?style=for-the-badge)
-![Gemini API](https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-00A67E?style=for-the-badge)
 
 ### Data Analytics & Tools
 
@@ -133,46 +106,27 @@ I enjoy combining software engineering with Artificial Intelligence to create me
 
 ### 1. Codebase RAG Assistant
 
-AI-powered developer assistant that analyzes uploaded and GitHub repositories.
+AI-powered developer assistant featuring semantic code search, repository analysis, RAG-based chat, code review, and automated test generation.
 
-- Semantic code search and repository analysis.
-- RAG-based chat and code explanations.
-- Code review, impact analysis and code fixing.
-- AI test-case generation and automated Pytest execution.
-
-**Tech Stack:** React, Vite, FastAPI, Python, PostgreSQL, pgvector, Ollama, Qwen2.5-Coder.
+**Tech:** React, FastAPI, PostgreSQL, pgvector, Ollama, Qwen2.5-Coder.
 
 ### 2. AI-Powered Interview Preparation Platform
 
-An intelligent platform generating personalized interview questions and concept explanations.
+An intelligent interview preparation platform generating personalized questions, explanations, and preparation sessions using Generative AI.
 
-- Role-specific interview preparation.
-- AI-generated questions and explanations.
-- Secure authentication and personalized sessions.
-- Responsive interface with interactive animations.
-
-**Tech Stack:** React, Node.js, MongoDB, Gemini API, Tailwind CSS, Framer Motion.
+**Tech:** React, Node.js, MongoDB, Gemini API, Tailwind CSS.
 
 ### 3. AI-Powered Event Booking System
 
-An AI-powered event booking platform with intelligent recommendations.
+Full-stack event booking application with AI chatbot assistance, personalized event recommendations, wishlist management, and dashboards.
 
-- Event booking and comparison.
-- Wishlist and personalized dashboards.
-- AI chatbot for event assistance.
-- Smart search and personalized recommendations.
-
-**Tech Stack:** React, TypeScript, Node.js, MongoDB, Gemini API.
+**Tech:** React, TypeScript, Node.js, MongoDB, Gemini API.
 
 ### 4. Pizza Sales Analytics Dashboard
 
-Interactive business intelligence dashboard.
+Interactive business intelligence dashboard for analyzing revenue, sales trends, average order value, and product performance.
 
-- Revenue and sales performance analysis.
-- Average order value and sales trends.
-- Product performance insights.
-
-**Tech Stack:** Power BI, SQL, Python, Pandas, NumPy.
+**Tech:** Power BI, SQL, Python, Pandas, NumPy.
 
 ---
 
@@ -180,29 +134,25 @@ Interactive business intelligence dashboard.
 
 <div align="center">
 
-<img width="49%" src="https://gitshine.com/api?username=ajayvarshaan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ajayvarshaan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img width="49%" src="https://gitshine.com/api/top-langs/?username=ajayvarshaan&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://gitshine.com/graph?username=ajayvarshaan&bg_color=0d1117&color=00e5ff&line=8b5cf6&point=ffffff&area=true&area_color=164e63&hide_border=true&custom_title=Contribution%20Activity&height=350"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajayvarshaan&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
----
-
-## 🔥 GitHub Streak
+### 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://gitshine.com/streak?username=ajayvarshaan&theme=tokyonight"/>
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ajayvarshaan&bg_color=0d1117&color=00e5ff&line=8b5cf6&point=ffffff&area=true&area_color=164e63&hide_border=true&custom_title=Contribution%20Activity&height=350" />
+
+</div>
+
+### 🔥 GitHub Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=ajayvarshaan&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -212,7 +162,7 @@ Interactive business intelligence dashboard.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ajayvarshaan/ajayvarshaan/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+![Contribution Snake](https://raw.githubusercontent.com/ajayvarshaan/ajayvarshaan/output/github-contribution-grid-snake-dark.svg)
 
 </div>
 
@@ -222,20 +172,9 @@ Interactive business intelligence dashboard.
 
 <div align="center">
 
-<a href="YOUR_LIVE_PORTFOLIO_URL">
-<img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/ajayvarshaan)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/ajayvarshaan)
 
-<a href="https://linkedin.com/in/ajayvarshaan">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="https://github.com/ajayvarshaan">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<br/>
-
-### 💡 "Building today, innovating with AI for tomorrow." 🚀
+**"Building today, innovating with AI for tomorrow."** 🚀
 
 </div>
