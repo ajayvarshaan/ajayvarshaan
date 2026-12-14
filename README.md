@@ -1,8 +1,4 @@
 
-<!-- ===================================================== -->
-<!-- AJAY VARSHAAN - GITHUB PROFILE README -->
-<!-- ===================================================== -->
-
 <div align="center">
 
 # 👋 Hey, I'm Ajay Varshaan!
@@ -11,11 +7,19 @@
 
 ### AI Full Stack Developer | Generative AI | MERN Stack | Data Analytics
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black)](YOUR_PORTFOLIO_URL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ajayvarshaan)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ajayvarshaan)
+<a href="YOUR_LIVE_PORTFOLIO_URL">
+<img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
+</a>
 
-<img src="https://komarev.com/ghpvc/?username=ajayvarshaan&label=Profile%20Views&color=00e5ff&style=flat" />
+<a href="https://github.com/ajayvarshaan/Portfolio-AJAY">
+<img src="https://img.shields.io/badge/PORTFOLIO_SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://linkedin.com/in/ajayvarshaan">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=ajayvarshaan&label=PROFILE+VIEWS&color=00e5ff&style=flat"/>
 
 </div>
 
@@ -27,7 +31,7 @@ I'm **Ajay Varshaan**, an AI Full Stack Developer and M.Tech Computer Science an
 
 Currently working as a **Full Stack Developer Intern at Saasta Software & Services**, expanding my knowledge of AI technologies, software architecture, and real-world application development.
 
-Previously, I completed a **6-month Web Developer Internship at Maarrs Solutions**, where I gained hands-on experience in frontend development, responsive UI design, REST API integration, and production-level web applications.
+Previously, I completed a **6-month Web Developer Internship at Maarrs Solutions**, gaining practical experience in frontend development, responsive UI design, REST API integration, and production-level web applications.
 
 I enjoy combining software engineering with Artificial Intelligence to create meaningful, scalable, and user-centric applications.
 
@@ -36,7 +40,7 @@ I enjoy combining software engineering with Artificial Intelligence to create me
 - 💻 **Current:** Full Stack Developer Intern — Saasta Software & Services.
 - 🌐 **Previous:** Web Developer Intern — Maarrs Solutions (6 Months).
 - 🎓 **Education:** M.Tech Computer Science and Engineering.
-- 🤖 **Specialization:** AI Full Stack Development, Generative AI and Intelligent Systems.
+- 🤖 **Focus:** AI Full Stack Development, Generative AI and Intelligent Systems.
 
 ### 🔭 Currently Working On
 
@@ -69,11 +73,13 @@ I enjoy combining software engineering with Artificial Intelligence to create me
 
 ### Explore My Development Journey
 
-<a href="YOUR_PORTFOLIO_URL">
-  <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black" />
+<a href="YOUR_LIVE_PORTFOLIO_URL">
+<img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
 </a>
 
 **Projects | Technical Skills | Experience | Contact**
+
+[View Portfolio Source Code](https://github.com/ajayvarshaan/Portfolio-AJAY)
 
 </div>
 
@@ -127,7 +133,7 @@ I enjoy combining software engineering with Artificial Intelligence to create me
 
 ### 1. Codebase RAG Assistant
 
-An AI-powered developer assistant that analyzes uploaded and GitHub repositories.
+AI-powered developer assistant that analyzes uploaded and GitHub repositories.
 
 - Semantic code search and repository analysis.
 - RAG-based chat and code explanations.
@@ -138,7 +144,7 @@ An AI-powered developer assistant that analyzes uploaded and GitHub repositories
 
 ### 2. AI-Powered Interview Preparation Platform
 
-An intelligent platform that generates personalized interview questions and concept explanations.
+An intelligent platform generating personalized interview questions and concept explanations.
 
 - Role-specific interview preparation.
 - AI-generated questions and explanations.
@@ -160,7 +166,7 @@ An AI-powered event booking platform with intelligent recommendations.
 
 ### 4. Pizza Sales Analytics Dashboard
 
-An interactive business intelligence dashboard.
+Interactive business intelligence dashboard.
 
 - Revenue and sales performance analysis.
 - Average order value and sales trends.
@@ -174,25 +180,29 @@ An interactive business intelligence dashboard.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ajayvarshaan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://gitshine.com/api?username=ajayvarshaan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajayvarshaan&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
-### 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ajayvarshaan&bg_color=0d1117&color=00e5ff&line=8b5cf6&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+<img width="49%" src="https://gitshine.com/api/top-langs/?username=ajayvarshaan&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </div>
 
-### 🔥 GitHub Streak
+---
+
+## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=ajayvarshaan&theme=tokyonight&hide_border=true" />
+<img width="100%" src="https://gitshine.com/graph?username=ajayvarshaan&bg_color=0d1117&color=00e5ff&line=8b5cf6&point=ffffff&area=true&area_color=164e63&hide_border=true&custom_title=Contribution%20Activity&height=350"/>
+
+</div>
+
+---
+
+## 🔥 GitHub Streak
+
+<div align="center">
+
+<img src="https://gitshine.com/streak?username=ajayvarshaan&theme=tokyonight"/>
 
 </div>
 
@@ -202,7 +212,7 @@ An interactive business intelligence dashboard.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ajayvarshaan/ajayvarshaan/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+<img src="https://raw.githubusercontent.com/ajayvarshaan/ajayvarshaan/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
 
 </div>
 
@@ -212,11 +222,19 @@ An interactive business intelligence dashboard.
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black)](YOUR_PORTFOLIO_URL)
+<a href="YOUR_LIVE_PORTFOLIO_URL">
+<img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
+</a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/ajayvarshaan)
+<a href="https://linkedin.com/in/ajayvarshaan">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/ajayvarshaan)
+<a href="https://github.com/ajayvarshaan">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<br/>
 
 ### 💡 "Building today, innovating with AI for tomorrow." 🚀
 
