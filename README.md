@@ -41,9 +41,9 @@ I'm currently working as an **Intern at Saasta Software & Services**, expanding 
 I enjoy transforming ideas into real-world applications, experimenting with emerging AI technologies, and continuously learning something new every day.
 
 
-## 📊 Contribution Overview
+## 📈 Contribution Activity
 
-![Contribution Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ajayvarshaan&theme=tokyonight)
+[![Ajay's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ajayvarshaan&theme=tokyo-night&area=true&hide_border=true)](https://github.com/ajayvarshaan)
 
 
 **"Building today, innovating with AI for tomorrow."** 🚀
