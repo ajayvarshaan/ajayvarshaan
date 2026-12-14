@@ -1,58 +1,74 @@
-# 👨‍💻 About Me
+## 👋 Hey there! I'm Ajay Varshaan
 
-Hi there! I'm **Ajay Varshaan**, an aspiring **AI Full Stack Developer** and M.Tech Computer Science and Engineering student passionate about building intelligent applications and exploring emerging AI technologies.
+<div align="center">
 
-I'm currently working as an **Intern at Saasta Software & Services**, expanding my knowledge of Artificial Intelligence, AI-driven solutions, and real-world software development.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;AI+%26+Generative+AI+Enthusiast;MERN+Stack+Developer;Building+Intelligent+Applications;Exploring+LLMs+%26+RAG+Systems" />
 
-### 🚀 What I'm Working On
-- 🔭 Exploring AI-powered applications, Generative AI, and intelligent automation.
-- 💼 Currently gaining industry experience as an Intern at **Saasta Software & Services**.
-- 🧠 Developing a Codebase RAG Assistant with semantic search, code analysis, AI chat, and automated test generation.
-- 🌐 Building scalable full-stack applications with modern frontend and backend technologies.
+</div>
 
-### 🤝 Collaboration & Interests
-- 👯 Open to collaborating on AI/ML, Generative AI, and Full Stack Development projects.
-- 💡 Interested in solving real-world problems through AI-powered applications.
-- 🔍 Passionate about exploring LLMs, RAG architectures, AI Agents, and intelligent developer tools.
+### 🚀 About Me
 
-### 🌱 Currently Learning
-- Large Language Models (LLMs) and Generative AI.
-- Retrieval-Augmented Generation (RAG).
-- AI Agents and Agentic AI workflows.
-- Prompt Engineering and Context Engineering.
-- Vector Databases, Embeddings, and Semantic Search.
-- Advanced Python and AI Full Stack Development.
+I'm an enthusiastic **Full Stack Developer and AI-focused Software Developer**, currently pursuing M.Tech in Computer Science and Engineering.
 
-### 💬 Ask Me About
-- **Frontend:** React.js, JavaScript, TypeScript, Tailwind CSS, Material UI.
-- **Backend:** Python, FastAPI, Node.js, Express.js, REST APIs.
-- **Databases:** MongoDB, PostgreSQL, pgvector.
-- **AI Technologies:** Generative AI, RAG, LLMs, Gemini API, Ollama, Embeddings.
-- **Data Analytics:** Power BI, SQL, Python, Pandas, NumPy.
+💼 Currently working as a **Full Stack Developer Intern at Saasta Software & Services**, exploring modern software development and AI-driven technologies.
 
-### 🛠️ Technologies & Tools
-- Languages: Java, JavaScript, Python, SQL.
-- Development: React.js, Vite, Node.js, FastAPI.
-- Databases: MongoDB, PostgreSQL, pgvector.
-- AI: Gemini API, Ollama, Qwen2.5-Coder.
-- Tools: Git, GitHub, VS Code, Postman.
+💻 Previously worked as a **Web Developer Intern at Maarrs Solutions**, gaining practical experience in building responsive and scalable web applications.
 
-### ⚡ Fun Fact
-I enjoy transforming ideas into real-world applications, experimenting with emerging AI technologies, and continuously learning something new every day.
+I enjoy combining software engineering with Artificial Intelligence to build intelligent, user-centric applications and solve real-world problems.
 
+### 🔭 What I'm Currently Doing
 
+- 🚀 Working on full-stack development and AI-powered solutions.
+- 🧠 Exploring Generative AI, LLMs, RAG architectures, and AI Agents.
+- ⚡ Building intelligent developer tools and AI-integrated applications.
+- 🔍 Improving my knowledge of system design, backend development, and scalable architectures.
 
+### 🛠️ Tech Stack & Expertise
 
+**Frontend Development**
+- React.js, JavaScript, TypeScript
+- HTML5, CSS3, Tailwind CSS
+- Material UI, SCSS, Framer Motion
 
+**Backend Development**
+- Python, FastAPI
+- Node.js, Express.js
+- REST APIs, JWT Authentication
 
-## 📈 Contribution Analytics
+**Databases**
+- MongoDB, PostgreSQL
+- pgvector, SQLAlchemy
 
-[![Ajay's Activity Graph](https://gitshine.com/graph?username=ajayvarshaan&bg_color=0d1117&color=c9d1d9&line=00e5ff&point=ffffff&area=true&area_color=164e63&hide_border=true&height=350&radius=12&custom_title=GitHub%20Contribution%20Trends)](https://github.com/ajayvarshaan)
+**Artificial Intelligence**
+- Generative AI, LLMs, RAG
+- Prompt Engineering, Embeddings
+- Google Gemini API, Ollama
+- Qwen2.5-Coder, Semantic Search
 
-**Building today, innovating with AI for tomorrow.** 🚀
+**Data Analytics**
+- Power BI, SQL
+- Python, Pandas, NumPy
+- Tableau, Excel
 
+### 🧩 Featured Projects
 
+- 🤖 **Codebase RAG Assistant** – AI-powered code analysis, semantic search, RAG chat, and automated test generation.
+- 💡 **AI Interview Preparation Platform** – Personalized interview preparation using Generative AI.
+- 🎟️ **AI-Powered Event Booking System** – Intelligent event recommendations and AI-powered event assistance.
+- 📊 **Pizza Sales Analytics Dashboard** – Interactive business intelligence and sales analytics.
 
+### 🌱 Currently Exploring
 
+- Agentic AI & Multi-Agent Systems
+- Advanced RAG Architectures
+- LLM Application Development
+- Vector Databases & Semantic Retrieval
+- AI Automation & Intelligent Workflows
 
+### 🤝 Let's Collaborate!
 
+I'm interested in collaborating on innovative projects involving Full Stack Development, Artificial Intelligence, Generative AI, and intelligent automation.
+
+### ⚡ Developer Mindset
+
+**"Building today, innovating with AI for tomorrow."** 🚀
