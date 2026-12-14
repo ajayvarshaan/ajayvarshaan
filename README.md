@@ -45,8 +45,7 @@ I enjoy transforming ideas into real-world applications, experimenting with emer
 
 ## 📈 Contribution Analytics
 
-[![Ajay's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ajayvarshaan&bg_color=0d1117&color=00e5ff&line=8b5cf6&point=ffffff&area=true&area_color=312e81&hide_border=true&custom_title=Contribution%20Activity)](https://github.com/ajayvarshaan)
+[![Ajay's Activity Graph](https://gitshine.com/graph?username=ajayvarshaan&bg_color=0d1117&color=00e5ff&line=8b5cf6&point=ffffff&area=true&hide_border=true)](https://github.com/ajayvarshaan)
 
+**"Building today, innovating with AI for tomorrow." 🚀**
 
-
-**"Building today, innovating with AI for tomorrow."** 🚀
